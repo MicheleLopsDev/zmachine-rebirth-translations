@@ -25,11 +25,11 @@ Il testo originale di Zork I, II e III viene dal codice sorgente pubblicato da M
 
 ## Come si installa
 
-**Dall'app:** nella libreria tocca **Traduzioni disponibili** e scegli la lingua. L'app scarica il pacchetto e prima di installarlo ne controlla l'impronta SHA-256.
+**Dall'app:** nella libreria, sotto il gioco installato, tocca **Lingua** e scegli la lingua. L'app scarica il pacchetto e prima di installarlo ne controlla l'impronta SHA-256.
 
 **A mano:** scarica lo zip dalla pagina [Releases](https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases) e importalo con **Importa una traduzione**, senza estrarlo.
 
-Per tornare all'inglese, tocca **Togli la traduzione** sotto il gioco.
+Per tornare all'inglese, in **Lingua** scegli **Inglese (originale)**.
 
 ## Cosa c'è in un pacchetto
 
