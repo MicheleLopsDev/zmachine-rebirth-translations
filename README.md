@@ -51,10 +51,10 @@ Ogni pacchetto è uno zip normale, senza password: chiunque può aprirlo e contr
 Con i tool del repository dell'app:
 
 ```powershell
-.\gradlew.bat -q :tools-extractor:run --args="--pack <strings_it.json> 1 <autori> <email> <zork1-it-3.zip>"
-.\gradlew.bat -q :tools-extractor:run --args="--index <index.json> <zork1-it-3.zip> https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-1/zork1-it-3.zip Italiano"
+.\gradlew.bat -q :tools-extractor:run --args="--pack <strings_it.json> <versione> <autori> <email> <zork1-it-N.zip>"
+.\gradlew.bat -q :tools-extractor:run --args="--index <index.json> <zork1-it-N.zip> https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-N/zork1-it-N.zip Italiano"
 ```
 
-Poi si crea la release `zork1-it-1` con lo zip allegato e si fa il commit di `index.json`.
+Poi si crea la release `zork1-it-N` (N è la versione) con lo zip allegato e si fa il commit di `index.json`.
 
 **Per togliere un pacchetto** si cancella la sua release e si toglie la sua riga da `index.json`. Le app non lo vedranno più.
