@@ -15,13 +15,13 @@ Se sei titolare di diritti su un gioco e vuoi che la sua traduzione venga tolta,
 
 ## Traduzioni disponibili
 
-I pacchetti v2 usano l'accordo degli aggettivi: servono l'app 0.1.2-test o successiva.
+I pacchetti v3 usano l'accordo degli aggettivi: servono l'app 0.1.2-test o successiva, e la 0.1.3-test per l'accordo completo ("È già aperta", "Presa").
 
 | Gioco | Versione del gioco | Lingua | Pacchetto |
 | --- | --- | --- | --- |
-| Zork I | release 88, serial 840726 | Italiano | `zork1-it-2.zip` |
-| Zork II | release 48, serial 840904 | Italiano | `zork2-it-2.zip` |
-| Zork III | release 17, serial 840727 | Italiano | `zork3-it-2.zip` |
+| Zork I | release 88, serial 840726 | Italiano | `zork1-it-3.zip` |
+| Zork II | release 48, serial 840904 | Italiano | `zork2-it-3.zip` |
+| Zork III | release 17, serial 840727 | Italiano | `zork3-it-3.zip` |
 
 Il testo originale di Zork I, II e III viene dal codice sorgente pubblicato da Microsoft con licenza MIT nel 2025 ([historicalsource](https://github.com/historicalsource)). Ogni pacchetto contiene la nota MIT in `LICENSE.txt`.
 
@@ -51,8 +51,8 @@ Ogni pacchetto è uno zip normale, senza password: chiunque può aprirlo e contr
 Con i tool del repository dell'app:
 
 ```powershell
-.\gradlew.bat -q :tools-extractor:run --args="--pack <strings_it.json> 1 <autori> <email> <zork1-it-2.zip>"
-.\gradlew.bat -q :tools-extractor:run --args="--index <index.json> <zork1-it-2.zip> https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-1/zork1-it-2.zip Italiano"
+.\gradlew.bat -q :tools-extractor:run --args="--pack <strings_it.json> 1 <autori> <email> <zork1-it-3.zip>"
+.\gradlew.bat -q :tools-extractor:run --args="--index <index.json> <zork1-it-3.zip> https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-1/zork1-it-3.zip Italiano"
 ```
 
 Poi si crea la release `zork1-it-1` con lo zip allegato e si fa il commit di `index.json`.

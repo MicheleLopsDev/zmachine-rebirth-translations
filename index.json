@@ -6,9 +6,9 @@
             "serial": "840726",
             "language": "it",
             "languageName": "Italiano",
-            "version": 2,
-            "url": "https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-2/zork1-it-2.zip",
-            "sha256": "094931eeed13bf0d47a151ef6ca05f6ba1c9cc05275ff9bf97eeb278c9926109"
+            "version": 3,
+            "url": "https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-3/zork1-it-3.zip",
+            "sha256": "26ad20fba0c8bade0ca3bde7ada5a16bfa5ae878fb6449024bd8a8bfc8d2173c"
         },
         {
             "game": "zork2",
@@ -16,9 +16,9 @@
             "serial": "840904",
             "language": "it",
             "languageName": "Italiano",
-            "version": 2,
-            "url": "https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork2-it-2/zork2-it-2.zip",
-            "sha256": "b0f68aee6a7fd4cf38c652d018d6c771cb04dc12423cd9ac3a555a44d00195f3"
+            "version": 3,
+            "url": "https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork2-it-3/zork2-it-3.zip",
+            "sha256": "73f83022a99a709ea3da126345185dc6ab20e414d136ca3d02b573b5383df6a4"
         },
         {
             "game": "zork3",
@@ -26,9 +26,9 @@
             "serial": "840727",
             "language": "it",
             "languageName": "Italiano",
-            "version": 2,
-            "url": "https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork3-it-2/zork3-it-2.zip",
-            "sha256": "8a1445dd8cee984214d8e4829fb2d3289b33000f9b5baaaa710ca5c3d65b864e"
+            "version": 3,
+            "url": "https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork3-it-3/zork3-it-3.zip",
+            "sha256": "5790aa6fe467aa29be5523dca5f3613283ebaf979296f13f07451d396936287b"
         }
     ]
 }
