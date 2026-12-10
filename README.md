@@ -15,6 +15,8 @@ Se sei titolare di diritti su un gioco e vuoi che la sua traduzione venga tolta,
 
 ## Traduzioni disponibili
 
+I pacchetti v2 usano l'accordo degli aggettivi: servono l'app 0.1.2-test o successiva.
+
 | Gioco | Versione del gioco | Lingua | Pacchetto |
 | --- | --- | --- | --- |
 | Zork I | release 88, serial 840726 | Italiano | `zork1-it-2.zip` |
